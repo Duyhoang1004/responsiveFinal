@@ -1,0 +1,97 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #dedede;
+    padding: 5px;
+    margin: 15px;
+    font-size: 25px;
+    font-family:Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-family:Arial, sans-serif;
+    font-size: 1.95em;
+}
+
+h2{
+    text-align:center;
+  }
+
+li{
+    margin-top: 20px;
+}
+
+img{
+    padding:0%;
+    width: 95%;
+  }
+
+.label{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+figcaption{
+    text-align: center;
+    color: gold;
+
+}
+figure{
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 5px solid blue;
+    border-radius: 5%;
+}
+@media screen and (min-width: 772px){
+    figure{
+        border-radius: 50%;
+        align-items: stretch;
+        overflow: hidden;
+    }
+
+    .grid{
+        display: grid;
+        grid-template-columns: 45% 45%;
+        gap :5px;
+    }
+    img{
+       width: 100%;
+       object-fit: cover;
+       height: auto;
+
+}
+    .grid figure:last-child{
+        grid-column: 2 span;
+        justify-self: center;
+        width: 90%;
+        height: auto;
+    }
+}
+@media screen and (min-width: 992px){
+    figure{
+        border-radius: 0%;
+
+    }
+    .grid figure:nth-child(3n){
+        grid-column: 2 span;
+        justify-self: center;
+        width: 90%;
+        height: auto;
+    }
+
+}
+@media screen and ( prefers-color-scheme: dark){
+    figure{
+        border: 5px solid black;
+        background-color: black;
+    }
+}
+@media screen and (prefers-reduced-motion:reduce){
+    html{
+    scroll-behavior: unset;
+}
+}
